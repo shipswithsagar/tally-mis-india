@@ -74,4 +74,24 @@ Use with [Project Instructions](PROJECT-INSTRUCTIONS.md). Replace [Entity], [Per
 
 **Example:** Use [the sample CSV](examples/monthly-pl.csv) for April vs March 2026. Expected operating profit ₹1,50,000 vs ₹1,30,000. Cash, ageing and GST are unavailable. See [full sample result](examples/EXPECTED.md).
 
+## 10. Cash flow and cash reconciliation
+
+**Upload:** Tally Cash Flow, Cash/Bank Book or cash and bank ledgers with voucher detail, and opening/closing Trial Balance or Balance Sheet. Set the same period and confirm which accounts count as cash and cash equivalents.
+
+> Build a direct-method management cash flow for [Entity] for [Period] using actual cash and bank movements. Show customer collections, operating payments, investing flows, financing flows and unclassified movements with source references. Exclude and reconcile transfers between in-scope cash and bank accounts so they do not inflate receipts and payments. Exclude non-cash entries. Reconcile opening cash plus net movement to closing cash, showing any separately evidenced FX effect and any unexplained difference. Keep unsupported classifications unclassified. Show the prior period only if comparable data exists.
+
+**Example:** Opening cash ₹1,00,000. Customer collections ₹80,000 less operating payments ₹50,000 yield ₹30,000 operating inflow. Equipment purchase ₹20,000 and loan proceeds ₹10,000 give net cash increase ₹20,000. Expected closing cash ₹1,20,000. A ₹5,000 transfer from bank to petty cash within scope has zero effect on total cash. If the book closing balance is ₹1,19,500, flag a ₹500 shortfall.
+
+[TallyHelp — Cash Flow report](https://help.tallysolutions.com/tally-prime/accounting-financial-reports/cash-flow-and-projection-report-tally/)
+
+## 11. Sales summary
+
+**Upload:** Detailed Sales Register and relevant Credit Note Register for both periods, plus P&L sales ledger totals for reconciliation. Include item, units and customer identifiers only if needed for the requested breakdowns.
+
+> Build the net sales summary for [Entity] for [Period] versus [Prior Period]. Show invoice count, invoiced sales excluding GST after invoice-level discounts, returns and sales credits excluding GST, net sales, movement in INR and percent, and GST separately where supported. Count unique posted invoices and avoid subtracting credits twice if the register already nets them. Exclude cancelled, optional and non-sales vouchers. Separate sales from collections. Show top customers and items by net sales only where invoice detail supports and reconciles the breakdown. Tie net sales to comparable P&L sales ledgers, explain documented scope differences, and flag the residual.
+
+**Example:** Three posted invoices total ₹1,00,000 excluding GST after invoice discounts. A separate ₹5,000 sales return gives ₹95,000 net sales. Prior net sales ₹90,000 gives growth of ₹5,000 (+5.56%). If comparable P&L sales are ₹94,500, flag a ₹500 difference (register less P&L).
+
+[TallyHelp — Sales Register](https://help.tallysolutions.com/how-to-work-with-sales-register-in-tallyprime/) · [Credit Note Register](https://help.tallysolutions.com/credit-note-register/)
+
 For a legal question, use the [legal notes and review prompt](INDIAN-LAW-EXAMPLES.md).
