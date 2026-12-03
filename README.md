@@ -2,6 +2,11 @@
 
 A no-code monthly finance MIS workflow for Indian CAs, CMAs and financial analysts. Use TallyPrime exports as the only source of reported figures. Use official Indian publications for any legal references.
 
+## Report prompts and Indian law
+
+- [Copy-paste Claude prompts by report](REPORT-PROMPTS.md) includes the Tally exports to upload and the expected result for each example.
+- [Indian law in plain English](INDIAN-LAW-EXAMPLES.md) includes examples and a legal review prompt.
+
 ## Run the sample
 
 1. Create a private Claude Project. Paste [PROJECT-INSTRUCTIONS.md](PROJECT-INSTRUCTIONS.md) into its project instructions, or provide it with the first message if your interface has no instructions field.
